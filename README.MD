@@ -34,6 +34,8 @@ GameMeta iki parçadan oluşur: telefonundaki **GameMeta uygulaması** (kumanda)
 2. Dil seçip **Başla**'ya bas. Kurulum program ekranında adım adım ilerler: sanal kumanda sürücüsü (ViGEmBus, imzası doğrulanarak), güvenlik duvarı izni, kısayollar. Bitince GameMeta PC kendiliğinden açılır.
 3. Telefondaki uygulamayı aç → **QR ile bağlan** → PC penceresindeki QR'ı okut. Bağlandın. 🎉
 
+> Sürüm sayfası: [v1.0](https://github.com/aykutsen1987/GameMeta/releases/tag/v1.0) · Doğrudan indirme: `https://github.com/aykutsen1987/GameMeta/releases/latest/download/GameMeta-Setup.exe`
+
 > **Windows "SmartScreen" uyarısı verirse:** Kurulum dosyası henüz kod imzası taşımadığı için "Windows bilgisayarınızı korudu" çıkabilir. **Daha fazla bilgi → Yine de çalıştır**'ı seç. Bazı antivirüs programları paketlenmiş kurulum dosyalarını yanlışlıkla işaretleyebilir; şüphen olursa kaynak kodu depodadır ve kendin derleyebilirsin.
 
 ### 🔗 Bağlanma yolları
@@ -97,6 +99,8 @@ GameMeta has two parts: the **GameMeta app** on your phone (the controller) and 
 2. Pick a language and press **Start**. Setup shows each step: virtual controller driver (ViGEmBus, signature verified), firewall rule, shortcuts. GameMeta PC then opens by itself.
 3. Open the phone app → **Connect with QR** → scan the QR shown in the PC window. You're connected. 🎉
 
+> Release page: [v1.0](https://github.com/aykutsen1987/GameMeta/releases/tag/v1.0) · Direct download: `https://github.com/aykutsen1987/GameMeta/releases/latest/download/GameMeta-Setup.exe`
+
 > **If Windows SmartScreen warns you:** the installer is not code-signed yet, so "Windows protected your PC" may appear. Choose **More info → Run anyway**. Some antivirus tools flag packaged installers by mistake; the source is in this repository if you prefer to build it yourself.
 
 ### 🔗 Ways to connect
@@ -159,7 +163,7 @@ C# (.NET 8, WinForms) · ViGEm.Client · QRCoder · kurulum: Python (tkinter) + 
 
 **Sürüm yayınlama**
 1. `pc/GameMeta.PC/GameMeta.PC.csproj` içinde `<Version>`'ı ve `installer/gamemeta_setup.py` içindeki `VERSION`'ı yükselt.
-2. GitHub → Releases → yeni sürüm: etiket `v1.0.0`, dosyayı **`GameMeta-Setup.exe`** adıyla ekle (indirme düğmesi bu adı kullanır).
+2. GitHub → Releases → yeni sürüm: etiket `v1.0` (şu anki sürüm: <https://github.com/aykutsen1987/GameMeta/releases/tag/v1.0>), dosyayı **`GameMeta-Setup.exe`** adıyla ekle (indirme düğmesi bu adı kullanır). Sürüm "Pre-release" veya "Draft" olmamalı; yoksa `latest` bağlantısı çalışmaz.
 
 **Telefon simülatörü (PC'yi telefonsuz denemek için):** `python tools/phone_sim.py`
 
@@ -172,7 +176,7 @@ C# (.NET 8, WinForms) · ViGEm.Client · QRCoder · kurulum: Python (tkinter) + 
 C# (.NET 8, WinForms) · ViGEm.Client · QRCoder · installer: Python (tkinter) + PyInstaller. Android: Kotlin · Jetpack Compose.
 
 - **Build the installer:** install the .NET 8 SDK and Python 3.10+, run `build_setup.bat` → `dist\GameMeta-Setup.exe`. Run the app only: `cd pc\GameMeta.PC && dotnet run` (ViGEmBus required).
-- **Release:** bump `<Version>` in `GameMeta.PC.csproj` and `VERSION` in `installer/gamemeta_setup.py`, then create a GitHub release tagged `v1.0.0` with the file named **`GameMeta-Setup.exe`**.
+- **Release:** bump `<Version>` in `GameMeta.PC.csproj` and `VERSION` in `installer/gamemeta_setup.py`, then create a GitHub release tagged `v1.0` (current: <https://github.com/aykutsen1987/GameMeta/releases/tag/v1.0>) with the file named **`GameMeta-Setup.exe`**. It must not be a Pre-release or Draft, or the `latest` link will not work.
 - **Phone simulator:** `python tools/phone_sim.py` · **Docs:** `docs/PROTOCOL.md`, `docs/TESTING.md`
 </details>
 
